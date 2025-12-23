@@ -1,0 +1,16 @@
+C:\Users\Lenovo\Desktop\bproje\bproje\bin\Debug\net8.0-windows\bproje.exe
+C:\Users\Lenovo\Desktop\bproje\bproje\bin\Debug\net8.0-windows\bproje.deps.json
+C:\Users\Lenovo\Desktop\bproje\bproje\bin\Debug\net8.0-windows\bproje.runtimeconfig.json
+C:\Users\Lenovo\Desktop\bproje\bproje\bin\Debug\net8.0-windows\bproje.dll
+C:\Users\Lenovo\Desktop\bproje\bproje\bin\Debug\net8.0-windows\bproje.pdb
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.Form1.resources
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.csproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.dll
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\refint\bproje.dll
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.pdb
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\bproje.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\bproje\bproje\obj\Debug\net8.0-windows\ref\bproje.dll
